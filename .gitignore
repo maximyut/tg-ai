@@ -1,0 +1,5 @@
+.env
+dist
+.vercel
+.kilo
+node_modules

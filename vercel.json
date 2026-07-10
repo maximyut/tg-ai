@@ -1,0 +1,12 @@
+{
+  "buildCommand": "yarn build",
+  "outputDirectory": ".",
+  "functions": {
+    "api/telegram.ts": {
+      "maxDuration": 300
+    },
+    "api/smart-pdf-worker.ts": {
+      "maxDuration": 300
+    }
+  }
+}
